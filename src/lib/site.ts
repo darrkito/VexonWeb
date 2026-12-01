@@ -2,8 +2,8 @@
  * Datos de negocio en un solo lugar (NAP). Cualquier cambio de teléfono, dirección
  * u horario se hace aquí y se refleja en todo el sitio, el schema y los llms.txt.
  *
- * Nota: por ahora se usan el teléfono, la dirección y el horario de la ficha de Google de Luvory.
- * Antes de crear el perfil de Google Business de Vexon conviene una línea propia.
+ * Nota: el teléfono es la línea propia de Vexon; la dirección y el horario siguen siendo los de la
+ * ficha de Google de Luvory.
  */
 export const SITE = {
   name: 'Vexon by Capelton',
@@ -13,9 +13,9 @@ export const SITE = {
   tagline: 'Espacios que se mueven contigo',
   description:
     'Renta de oficinas móviles para obra y remodelación en Guadalajara y Zapopan. 8 modelos de 3 a 10 metros, para 3 a 9 personas, con clima y mesas de trabajo.',
-  phoneDisplay: '33 3324 4946',
-  phoneE164: '+523333244946',
-  whatsappNumber: '523333244946',
+  phoneDisplay: '33 1988 5461',
+  phoneE164: '+523319885461',
+  whatsappNumber: '523319885461',
   email: 'a.martinez@vexonmexico.com.mx',
   instagram: 'https://www.instagram.com/vexonmexico/',
   instagramHandle: '@vexonmexico',

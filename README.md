@@ -138,7 +138,8 @@ Los textos marcados con `POR CONFIRMAR` en `src/data/faqs.ts` están redactados 
 - [ ] Plazo mínimo de renta y qué incluye exactamente (traslado, instalación, recolección, mantenimiento).
 - [ ] Tiempo de entrega y cobertura real (¿solo ZMG o todo Jalisco?).
 - [ ] Facturación y cotización formal.
-- [ ] **Teléfono propio para Vexon** antes de crear su perfil de Google Business. Hoy el sitio usa el número y la dirección de Luvory; si dos perfiles comparten teléfono, Google puede fusionarlos o suspenderlos.
+- [x] Teléfono propio de Vexon: 33 1988 5461.
+- [ ] **Dirección propia** antes de crear el perfil de Google Business: el sitio aún usa la de Luvory y Google puede fusionar o suspender perfiles que la compartan.
 - [ ] Confirmar el dominio `vexonmexico.com.mx` y el acceso al DNS.
 - [ ] Renders en alta resolución, fotos reales de entregas e interiores. Hoy se usan los renders y fotos del catálogo 2026.
 - [ ] Permiso para usar logos de clientes de Capelton.

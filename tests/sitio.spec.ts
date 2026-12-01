@@ -19,7 +19,7 @@ for (const path of paginas) {
     const ld = await page.locator('script[type="application/ld+json"]').first().textContent();
     expect(() => JSON.parse(ld!)).not.toThrow();
     // Siempre hay al menos un CTA de WhatsApp con mensaje prellenado
-    expect(await page.locator('a[data-wa][href^="https://wa.me/523333244946?text="]').count()).toBeGreaterThan(0);
+    expect(await page.locator('a[data-wa][href^="https://wa.me/523319885461?text="]').count()).toBeGreaterThan(0);
   });
 
   test(`accesibilidad (axe, WCAG AA): ${path}`, async ({ page }) => {

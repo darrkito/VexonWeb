@@ -19,7 +19,7 @@ const pages = [
   { file: 'default', kicker: 'Renta de oficinas móviles', title: 'Tu oficina en obra, lista desde el primer día', sub: 'Guadalajara, Zapopan y la zona metropolitana', model: 'vx-10m' },
   { file: 'oficinas-moviles', kicker: 'Línea VX', title: '8 oficinas móviles de 3 a 10 metros', sub: 'Oficina abierta o con privado, de 3 a 9 personas', model: 'vx-8m' },
   { file: 'nosotros', kicker: 'Vexon by Capelton', title: 'Espacios que se mueven contigo', sub: 'Movilidad, funcionalidad y durabilidad', model: 'vx-6m' },
-  { file: 'contacto', kicker: 'Cotiza por WhatsApp', title: '33 3324 4946', sub: 'Lunes a viernes 8:00–18:00 · Sábado 9:00–14:00', model: 'vx-4m' },
+  { file: 'contacto', kicker: 'Cotiza por WhatsApp', title: '33 1988 5461', sub: 'Lunes a viernes 8:00–18:00 · Sábado 9:00–14:00', model: 'vx-4m' },
   { file: 'blog', kicker: 'Blog', title: 'Guías de oficinas móviles para obra', sub: 'Tamaños, requisitos y comparativas', model: 'vx-6p' },
   { file: 'soluciones-constructoras', kicker: 'Para constructoras', title: 'Tu caseta de obra, lista desde el primer día', sub: 'Oficinas móviles de 3 a 10 m', model: 'vx-6m' },
   { file: 'soluciones-remodelaciones', kicker: 'Para remodelaciones', title: 'Sigue atendiendo mientras remodelas', sub: 'Oficinas temporales desde 3 m', model: 'vx-3m' },
@@ -57,7 +57,7 @@ h1{font-size:${p.small ? 44 : 56}px;font-weight:700;line-height:1.04;margin-top:
 <div class="hatch"></div><div class="logo">${logo}</div>
 <div class="txt">${p.code ? `<div class="code">${p.code}</div><h1 style="font-size:46px">${p.title}</h1>` : `<div class="kicker">${p.kicker}</div><h1>${p.title}</h1>`}<div class="sub">${p.sub}</div></div>
 <img class="img" src="${img(p.model)}">
-<div class="bar"><span>vexonmexico.com.mx</span><span><b>WhatsApp</b> 33 3324 4946</span></div>
+<div class="bar"><span>vexonmexico.com.mx</span><span><b>WhatsApp</b> 33 1988 5461</span></div>
 </body></html>`;
 
 mkdirSync(root + 'public/og', { recursive: true });
