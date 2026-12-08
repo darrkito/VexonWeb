@@ -32,7 +32,7 @@ const ogUrl = new URL(ogImage, SITE.url).toString();
 const fullTitle = title.includes('Vexon') ? title : `${title} | Vexon`;
 const ld = graph(organization(), website(), webPage({ url: canonical, title: fullTitle, description, type: pageType }), ...schema);
 const gaId = import.meta.env.PUBLIC_GA_ID;
-const clarityId = import.meta.env.PUBLIC_CLARITY_ID;
+const clarityId = import.meta.env.PUBLIC_CLARITY_ID || 'zppfc1n4gs';
 ---
 <!doctype html>
 <html lang="es-MX">
@@ -98,6 +98,7 @@ const clarityId = import.meta.env.PUBLIC_CLARITY_ID;
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.vxTrack = function (name, params) {
         window.gtag('event', name, params || {});
+        if (window.clarity) window.clarity('event', name === 'click_whatsapp' ? 'wa_click' : name);
       };
       let loaded = false;
       function loadAnalytics() {
